@@ -1,0 +1,14 @@
+C:\Users\PC-1\source\repos\Aire_Acondicionado\Aire_Acondicionado\bin\Debug\net8.0\Aire_Acondicionado.exe
+C:\Users\PC-1\source\repos\Aire_Acondicionado\Aire_Acondicionado\bin\Debug\net8.0\Aire_Acondicionado.deps.json
+C:\Users\PC-1\source\repos\Aire_Acondicionado\Aire_Acondicionado\bin\Debug\net8.0\Aire_Acondicionado.runtimeconfig.json
+C:\Users\PC-1\source\repos\Aire_Acondicionado\Aire_Acondicionado\bin\Debug\net8.0\Aire_Acondicionado.dll
+C:\Users\PC-1\source\repos\Aire_Acondicionado\Aire_Acondicionado\bin\Debug\net8.0\Aire_Acondicionado.pdb
+C:\Users\PC-1\source\repos\Aire_Acondicionado\Aire_Acondicionado\obj\Debug\net8.0\Aire_Acondicionado.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC-1\source\repos\Aire_Acondicionado\Aire_Acondicionado\obj\Debug\net8.0\Aire_Acondicionado.AssemblyInfoInputs.cache
+C:\Users\PC-1\source\repos\Aire_Acondicionado\Aire_Acondicionado\obj\Debug\net8.0\Aire_Acondicionado.AssemblyInfo.cs
+C:\Users\PC-1\source\repos\Aire_Acondicionado\Aire_Acondicionado\obj\Debug\net8.0\Aire_Acondicionado.csproj.CoreCompileInputs.cache
+C:\Users\PC-1\source\repos\Aire_Acondicionado\Aire_Acondicionado\obj\Debug\net8.0\Aire_Acondicionado.dll
+C:\Users\PC-1\source\repos\Aire_Acondicionado\Aire_Acondicionado\obj\Debug\net8.0\refint\Aire_Acondicionado.dll
+C:\Users\PC-1\source\repos\Aire_Acondicionado\Aire_Acondicionado\obj\Debug\net8.0\Aire_Acondicionado.pdb
+C:\Users\PC-1\source\repos\Aire_Acondicionado\Aire_Acondicionado\obj\Debug\net8.0\Aire_Acondicionado.genruntimeconfig.cache
+C:\Users\PC-1\source\repos\Aire_Acondicionado\Aire_Acondicionado\obj\Debug\net8.0\ref\Aire_Acondicionado.dll
